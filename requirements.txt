@@ -1,0 +1,6 @@
+numpy
+opencv-python
+onnxruntime
+torch>=2.5.0
+onnx>=1.15.0
+onnxsim
